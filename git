@@ -1,0 +1,42 @@
+# Criar uma nova branch
+git checkout -b nova-funcionalidade
+
+# Adicionar alterações ao staging
+git add .
+
+# Realizar commit com mensagem descritiva
+git commit -m "Implementa nova funcionalidade X"
+
+# Enviar alterações para o repositório remoto
+git push origin nova-funcionalidade
+
+# Criar um Pull Request no GitHub
+# (Este passo é feito na interface do GitHub)
+
+# Comando para verificar a configuração
+git config --list
+
+# Configurar nome de usuário
+git config --global user.name "Seu Nome"
+# Configurar e-mail
+git config --global user.email "seuemail@exemplo.com"
+
+# Inicializar um repositório Git
+git init
+    # Adicionar arquivos antes de commitar
+git add .
+git commit -m "Mensagem do commit"
+
+# Trabalhando diretamente na branch principal
+git checkout main
+
+# Criar e mudar para uma nova branch
+git checkout -b nova-funcionalidade
+
+# Tentativa de merge que resulta em conflito
+git merge outra-branch
+
+# Editar arquivos conflitantes e resolver conflitos
+# Após resolver, adicionar e commitar as alterações
+git add arquivo-conflitante
+git commit -m "Resolver conflitos de merge"
